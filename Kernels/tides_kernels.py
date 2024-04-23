@@ -12,7 +12,7 @@ omega_i is the frequency of the constituent (given in table 2 in Schureman (1958
 to absolute time and depends on solar and lunar elements at absolute time (formulas given in table 2 in Schureman (1958))
 The nodal phase correction (depending ons moons node) is given by u_i(t). The formulas are again given in table 2 in Schureman (1958))
  
-The code provided here uses Parcels 3 and is an update of the code written by Mirial Sterl for parcels 2 (https://github.com/OceanParcels/Tides_GlobalOceanPlastic) 
+The code provided here works for Parcels v3 and is an update of the code written by Miriam Sterl for parcels v2 (https://github.com/OceanParcels/Tides_GlobalOceanPlastic) 
 that was used in Sterl et al. 2020 https://doi.org/10.1029/2019JC015583 
 
 The code was benchmarked using the code of Miriam Sterl for parcels 2 (https://github.com/OceanParcels/Tides_GlobalOceanPlastic) 
