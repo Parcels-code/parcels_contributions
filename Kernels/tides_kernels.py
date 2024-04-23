@@ -1,7 +1,7 @@
 """
 This file contains an euler forward/explicit euler (EE) and Runge Kutta 4 (RK4) kernel that calculates the zonal (u) and meridional (v) tidal transport using the tidal constituents provided in the FES2014 dataset (https://www.aviso.altimetry.fr/en/data/products/auxiliary-products/global-tide-fes/description-fes2014.html)
 In addition, it contains a function to initialize the fields of the tidal constituents. At the moment 11 tidal constituents 
-(M2, S2, N2, K1, O1, Q1, M4, K2, P1, Mf, Mm) are loaded (same as the ones used in CMEMS NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013 dataset
+(M2, S2, N2, K1, O1, Q1, M4, K2, P1, Mf, Mm) are loaded (same as the ones used in CMEMS NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013 dataset).
 The tidal currents are calculated using (here given for the zonal velocity only) (source: Godin 1972):
          __ 
 U_tide = >  f_i(t)*A^u_i(x)*cos[omega_i*(t-t0)+u_i(t)+V_i(t0)-phi^u_i(x)] 
