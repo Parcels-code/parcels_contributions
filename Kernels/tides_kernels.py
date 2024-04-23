@@ -7,7 +7,7 @@ The tidal currents are calculated using (here given for the zonal velocity only)
 U_tide = >  f_i(t)*A^u_i(x)*cos[omega_i*(t-t0)+u_i(t)+V_i(t0)-phi^u_i(x)] 
          ‾‾i in constituents 
 
-with ^u indicates u (zonal) component. The FES2014 dataset contains the amplitude A^u_i(x) and phase phi^u_i(x) for 34 tidal constiduents at an 1/16 deg grid. 
+with ^u indicates u (zonal) component. The FES2014 dataset contains the amplitude A^u_i(x) and phase phi^u_i(x) for 34 tidal constituents at a 1/16 deg grid. 
 omega_i is the frequency of the constituent (given in table 2 in Schureman (1958)). V_i(t0) repsresents phase shift with respect 
 to absolute time and depends on solar and lunar elements at absolute time (formulas given in table 2 in Schureman (1958))
 The nodal phase correction (depending ons moons node) is given by u_i(t). The formulas are again given in table 2 in Schureman (1958))
