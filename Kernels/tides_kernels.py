@@ -63,8 +63,6 @@ def create_tidal_fieldset(fieldset,starttime):
 
     #origin of time for tides calculation: 1 jan 1900, 00:00:00 UCT
     t0= datetime(1900,1,1,0,0,0)
-    #print((starttime-t0).total_days())
-    #datetime(2016,4,1,0,30,0,0)
     #time in seconds between origin of time for tides and starttime simulation
     fieldset.add_constant("t0rel",(starttime-t0).total_seconds())
 
