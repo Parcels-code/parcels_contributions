@@ -44,8 +44,7 @@ def getclosest_ij(lats, lons, latpt, lonpt):
     # 1D index of minimum dist_sq element
     minindex_flattened = np.nanargmin(dist_sq)  
     # return 2D index for latvals and lonvals arrays from 1D index
-    return np.unravel_index(minindex_flattened,
-                            lats.shape)  
+    return np.unravel_index(minindex_flattened, lats.shape)  
 
 
 
