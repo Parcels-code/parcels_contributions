@@ -105,42 +105,7 @@ def create_tidal_fieldset(fieldset,starttime):
     dimensions_Va = {"data": "Va", "lat": "lat", "lon": "lon"}
     dimensions_Vg = {"data": "Vg", "lat": "lat", "lon": "lon"} 
 
-
-    #### select indices if you want to only load part of the dataset
-    selection = True#True#True # set to true of you only want to look at local region, use False if you want to load in part of dataset
-    if selection:
-        lat_min = 50
-        lat_max = 55
-        lon_min = -30
-        lon_max = -25
-        #FES2014 tidal fields have longitudes defined from 0...360 degrees (so -180...0 --> 180...360)
-        if lon_max < 0 :
-            lon_max+=360
-        if lon_min < 0 : 
-            lon_min+=360
-        
-        #load one file to find indices corresponding to prediscribed min and max lat and lon values
-        filenameU=os.path.join(directory_FES2014,"eastward_velocity",tides["M2"]["name"]+".nc")#
-        test_data = xr.open_dataset(filenameU) 
-        latvals = test_data["lat"].values
-        lonvals = test_data["lon"].values
-        #put lon and lat valus on grid       
-        latvals_grid, lonvals_grid = np.meshgrid(latvals,lonvals) 
-        
-        #find indices closest to prediscribed lat and longitudes
-        iy_min, ix_min = getclosest_ij(latvals_grid, lonvals_grid, lat_min,lon_min)
-        iy_max, ix_max = getclosest_ij(latvals_grid, lonvals_grid, lat_max, lon_max)
-        ix_min -= 1
-        ix_max += 1
-        iy_min -= 1
-        iy_max += 1
-        if(lon_min<lon_max):  #selection of longitudes does not cross end of FES2014 grid
-            indices = {"lat": range(ix_min, ix_max), "lon": range(iy_min, iy_max)}
-        else: #selection of longitudes does cross end of FES2014 grid
-            iy_end = lonvals.size
-            indices = {"lat": range(ix_min, ix_max),"lon": list(range(0, iy_max)) + list(range(iy_min,iy_end))}
-    else:
-        indices = {}
+    indices = {}
     # add tidal field of each constituent in tides dictionary to fieldset
     for tide in tides:
         filenameU=os.path.join(directory_FES2014,"eastward_velocity/",tides[tide]["name"]+".nc")
