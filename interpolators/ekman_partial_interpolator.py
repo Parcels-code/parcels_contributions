@@ -144,7 +144,7 @@ class XEkmanPartialslip(VectorInterpolator):
         if not np.isfinite(delta_e) or delta_e <= 0:
             raise ValueError("delta_e must be positive and finite")
         self.delta_e = float(delta_e)
-        self.s = float(np.sign(f))
+        self.sign_f = float(np.sign(f))
         self.min_bottom_depth = float(min_bottom_depth)
 
     def interp(self, particle_positions, grid_positions, vectorfield):
@@ -255,10 +255,11 @@ class XEkmanPartialslip(VectorInterpolator):
             v_g = _linear_from_corners(corner_v[:, :1, :, :, ekman],
                                       xsi[ekman], eta[ekman], zeta[ekman], tau[ekman])
             height = bottom_depth[ekman] - np.broadcast_to(particle_positions["z"], u.shape)[ekman]
-            u[ekman], v[ekman] = ekman_velocity(u_g, v_g, height, self.delta_e, self.s)
+            u[ekman], v[ekman] = ekman_velocity(u_g, v_g, height, self.delta_e, self.sign_f)
 
         # Rotate physical velocities before converting to angular coordinates.
         if grid.mesh.is_spherical():
-            u /= 1852 * 60 * np.cos(np.deg2rad(particle_positions["y"]))
-            v /= 1852 * 60
+            deg2m = grid.deg2m
+            u /= deg2m * np.cos(np.deg2rad(particle_positions["y"]))
+            v /= deg2m
         return u, v, w
