@@ -62,7 +62,7 @@ The bottom-Ekman profile replaces horizontal interpolation in either hemisphere:
 Here s=+1 in the Northern Hemisphere and s=-1 in the Southern Hemisphere.
 
 Here delta_e is the e-folding length in metres, not a cutoff height. The profile
-extends through the FULL cell (there is no cutoff at 3*delta_e). Its bottom limit
+extends through the full cell (there is no cutoff at 3*delta_e). Its bottom limit
 is u = v = 0, and it approaches the reference current as h/delta_e increases.
 For cell height H the upper-face residual has magnitude
 hypot(u_g, v_g)*exp(-H/delta_e); exact matching to the cell above is not imposed.
