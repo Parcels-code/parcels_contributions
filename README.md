@@ -15,14 +15,14 @@ Repository where users can contribute Kernels, Interpolators, and code snippets 
 ### v4-compatible
 
 ### v3-compatible
-- [Stochastic beaching](Kernels/v3/stochastic_beaching.py) by @VictorOnink
-- [Stokes drift depth](Kernels/v3/stokes_drift_depth.py) by @VictorOnink
-- [Tides Kernels](Kernels/v3/tides_kernels.py) by @MeikeBos
-- [Windmixing KPP](Kernels/v3/windmixing_KPP.py) by @VictorOnink
+- [Stochastic beaching](Kernels/v3/stochastic_beaching.py) by [@VictorOnink](https://github.com/VictorOnink)
+- [Stokes drift depth](Kernels/v3/stokes_drift_depth.py) by [@VictorOnink](https://github.com/VictorOnink)
+- [Tides Kernels](Kernels/v3/tides_kernels.py) by [@MeikeBos](https://github.com/MeikeBos)
+- [Windmixing KPP](Kernels/v3/windmixing_KPP.py) by [@VictorOnink](https://github.com/VictorOnink)
 
 ## Interpolators
 _Since Interpolators were only introduced in Parcels v4, there are no v3-compatible Interpolators._
-- [Bottom Ekman spiral interpolator](Interpolators/v4/ekman_partial_interpolator.py) by @paolobellinopasquali
+- [Bottom Ekman spiral interpolator](Interpolators/v4/ekman_partial_interpolator.py) by [@paolobellinopasquali](https://github.com/paolobellinopasquali)
 
 
 ## Code Snippets
@@ -30,11 +30,11 @@ _Since Interpolators were only introduced in Parcels v4, there are no v3-compati
 ### v4-compatible
 
 ### v3-compatible
-- [Distance to land](Snippets/v3/distance_to_land.py) by @VictorOnink
-- [Particle release tutorial](Snippets/v3/parcels_tutorial-LGN_ParticleRelease.ipynb) by @Gomez023
-- [Regular grid interpolation](Snippets/v3/regular_grid_interpolation.py) by @CKehl
-- [Regular grid sampling](Snippets/v3/regular_grid_sample.py) by @CKehl
-- [Transform to VTK](Snippets/v3/transform_to_vtk.py) by @CKehl
+- [Distance to land](Snippets/v3/distance_to_land.py) by [@VictorOnink](https://github.com/VictorOnink)
+- [Particle release tutorial](Snippets/v3/parcels_tutorial-LGN_ParticleRelease.ipynb) by [@Gomez023](https://github.com/Gomez023)
+- [Regular grid interpolation](Snippets/v3/regular_grid_interpolation.py) by [@CKehl](https://github.com/CKehl)
+- [Regular grid sampling](Snippets/v3/regular_grid_sample.py) by [@CKehl](https://github.com/CKehl)
+- [Transform to VTK](Snippets/v3/transform_to_vtk.py) by [@CKehl](https://github.com/CKehl)
 
 
 ## How to contribute your custom Kernel, Interpolator, or Code Snippet?
